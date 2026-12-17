@@ -33,8 +33,8 @@ connectDB();
 const PORT = process.env.PORT || 4400;
 const app = express();
 const allowedOrigins = [
+  "https://royalwheels.netlify.app/",
   "http://localhost:5173",
-  "http://localhost:5174",
   process.env.FRONTEND_URL,
 ].filter(Boolean);
 

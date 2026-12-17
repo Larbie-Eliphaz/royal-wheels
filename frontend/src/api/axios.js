@@ -5,7 +5,9 @@ import {
   startTransaction,
 } from "./transactionProgress";
 
-const API = axios.create({baseURL:"http://localhost:4400/api",});
+const API = axios.create({
+  baseURL: `${import.meta.env.VITE_API_URL || "http://localhost:4400"}/api`,
+});
 
 const getSuccessMessage = (response) => {
   const serverMessage = response.data?.message;
